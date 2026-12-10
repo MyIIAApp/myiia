@@ -128,7 +128,8 @@ class NonMemberPayments extends React.Component<
       showgstinfoload:false,
       sacValue:[
         {id:1,value:998599},
-        {id:2,value:998363}
+        {id:2,value:998363},
+		{id:3,value:998397}
       ],
       // gstRates:[],
     };
